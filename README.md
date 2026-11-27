@@ -6,7 +6,7 @@ The application provides an interactive interface using Streamlit, making it eas
 
 ##  Live Demo
 
-**Try the application here:** [movie-recommender-system ∙ main ∙ app.py]
+**Try the application here:*[movie-recommender-system ∙ main ∙ app.py]
 
 ##  Features
 
